@@ -3,4 +3,4 @@ tex_comic_*_*.png
 !*.diff.png
 !textures/chara/_chr/*.diff.png
 !textures/outgame/comic/*.diff.png
-!*.srchash
+*.png.srchash
